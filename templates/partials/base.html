@@ -1,0 +1,167 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>DK INTERNATIONAL TRADING LIMITED.</title>
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="{% static 'img/LOGO.NAME.png' %}" sizes="16x16 32x32" type="image/x-icon">
+
+    <!-- Main CSS -->
+  <link rel="stylesheet" href="{% static 'css/master.css' %}">
+
+
+    <meta name="description" content="Trucking is transportation and Logistics website Kenya.">
+    <meta name="author" content="Astute-Technologies">
+    <meta name="keywords" content="transportation, logistics, transportation template, logistics template, cargo, Nairobi Goods and Services, Transport Solutions, business">
+
+    <!-- SWITCHER -->
+    <link rel="stylesheet" id="switcher-css" type="text/css" href="{% static 'assets/switcher/css/switcher.css' %}" media="all" />
+    <link rel="alternate stylesheet" type="text/css" href="{% static 'assets/switcher/css/color1.css' %}" title="color1" media="all" data-default-color="true" />
+    <link rel="alternate stylesheet" type="text/css" href="{% static 'assets/switcher/css/color2.css' %}" title="color2" media="all" />
+    <link rel="alternate stylesheet" type="text/css" href="{% static 'assets/switcher/css/color3.css' %}" title="color3" media="all" />
+    <link rel="alternate stylesheet" type="text/css" href="{% static 'assets/switcher/css/color4.css' %}" title="color4" media="all" />
+    <link rel="alternate stylesheet" type="text/css" href="{% static 'assets/switcher/css/color5.css' %}" title="color5" media="all" />
+    <link rel="alternate stylesheet" type="text/css" href="{% static 'assets/switcher/css/color6.css' %}" title="color6" media="all" />
+
+</head>
+
+	<body data-scrolling-animations="true">
+		<div class="sp-body">
+			<!-- Loader Landing Page -->
+			<div id="ip-container" class="ip-container">
+				<div class="ip-header" >
+					<div class="ip-loader">
+						<svg class="ip-inner" width="60px" height="60px" viewBox="0 0 80 80">
+							<path class="ip-loader-circlebg" d="M40,10C57.351,10,71,23.649,71,40.5S57.351,71,40.5,71 S10,57.351,10,40.5S23.649,10,39.3,10z"/>
+							<path id="ip-loader-circle" class="ip-loader-circle" d="M40,10C57.351,10,71,23.649,71,40.5S57.351,71,40.5,71 S10,57.351,10,40.5S23.649,10,40.5,10z"/>
+						</svg>
+					</div>
+				</div>
+			</div>
+			<!-- Loader end -->
+<header id="this-is-top">
+	            <div class="container-fluid">
+	                <div class="topmenu row">
+	                    <nav class="col-sm-offset-3 col-md-offset-4 col-lg-offset-4 col-sm-6 col-md-5 col-lg-5">
+
+	                        <a href="company-profile.php">read company profile</a>
+	                        <a href="#">WHY US</a>
+	                    </nav>
+	                    <nav class="text-right col-sm-3 col-md-3 col-lg-3">
+	                        <a href="#"><i class="fa fa-facebook"></i></a>
+	                        <a href="#"><i class="fa fa-google-plus"></i></a>
+	                        <a href="#"><i class="fa fa-twitter"></i></a>
+	                        <a href="#"><i class="fa fa-pinterest"></i></a>
+	                        <a href="#"><i class="fa fa-youtube"></i></a>
+	                    </nav>
+	                </div>
+	                <div class="row header">
+	                    <div class="col-sm-3 col-md-3 col-lg-3">
+	                        <img src="{% static 'img\LOGO.NAME.png' %}" width="200px" alt="Zeel Logistics"/>
+
+	                    </div>
+	                    <div class="col-sm-offset-1 col-md-offset-1 col-lg-offset-1 col-sm-8 col-md-8 col-lg-8">
+	                        <div class="text-right header-padding">
+
+	                            <div class="h-block"><span>EMAIL US</span>dkintrtrading@outlook.com</div>
+	                            <div class="h-block"><span>WORKING HOURS</span> 8.00 - 17.00</div>
+                                <div class="h-block"><span>WORKING DAYS</span>Mon - Sat</div>
+	                            <a class="btn btn-success" href="contact.php">CONTACT US TODAY</a>
+	                        </div>
+	                    </div>
+	                </div>
+	                <div id="main-menu-bg"></div>
+	                <a id="menu-open" href="#"><i class="fa fa-bars"></i></a>
+	                <nav class="main-menu navbar-main-slide">
+						<ul class="nav navbar-nav navbar-main">
+							<li><a href="{% url 'home'%}">HOME</a></li>
+							<li class="dropdown">
+								<a data-toggle="dropdown" class="dropdown-toggle border-hover-color1" href="">OUR SERVICES <i class="fa fa-angle-down"></i></a>
+								<ul class="dropdown-menu">
+									<li><a href="{% url 'clearance'%}"> Strategic Sourcing & Procurement</a></li>
+									<li><a href="{% url 'Logistics_Management'%}">Logistics Management</a></li>
+									<li><a href="{% url 'Custom_Product_Services'%}">Custom Product Services</a></li>
+									<li><a href="{% url 'Sampling_&_Proofing_Services'%}">Sampling & Proofing Services</a></li>
+									<li><a href="{% url 'warehousing'%}">Warehousing</a></li>
+									<li><a href="{% url 'supply_chain_management'%}">Supply Chain</a></li>
+								</ul>
+							</li>
+							<li><a href="{% url 'about'%}">ABOUT US</a></li>
+
+							<li><a href="{% url 'contact'%}">OUR CONTACTS</a></li>
+							<li><a class="btn_header_search" href="#"><i class="fa fa-search"></i></a></li>
+						</ul>
+						<div class="search-form-modal transition">
+							<form class="navbar-form header_search_form">
+								<i class="fa fa-times search-form_close"></i>
+								<div class="form-group">
+									<input type="text" class="form-control" placeholder="Search">
+								</div>
+								<button type="submit" class="btn btn_search customBgColor">Search</button>
+							</form>
+						</div>
+	                </nav>
+	                <a id="menu-close" href="#"><i class="fa fa-times"></i></a>
+	            </div>
+	        </header>
+            {% block content %}
+
+
+          {% endblock content %}
+
+       	<footer>
+        		<div class="color-part2"></div>
+        		<div class="color-part"></div>
+        		<div class="container-fluid">
+            		<div class="row block-content">
+               			<div class="col-sm-4 wow zoomIn" data-wow-delay="0.3s">
+                    		 <img src="{% static 'img/LOGO.NAME.png' %}" width="200px" alt="Zeel Logistics"/>
+	                        <p>Zeel Logistics is a well-established supply chain solution's firm majoring in logistics and consultancy.</p>
+	                        <div class="footer-icons">
+	                            <a href="#"><i class="fa fa-facebook-square fa-2x"></i></a>
+	                            <a href="#"><i class="fa fa-google-plus-square fa-2x"></i></a>
+	                            <a href="#"><i class="fa fa-twitter-square fa-2x"></i></a>
+	                            <a href="#"><i class="fa fa-pinterest-square fa-2x"></i></a>
+	                            <a href="#"><i class="fa fa-vimeo-square fa-2x"></i></a>
+	                        </div>
+	                        <a href="contact.php" class="btn btn-lg btn-danger">CONTACT US TODAY</a>
+	                    </div>
+	                    <div class="col-sm-2 wow zoomIn" data-wow-delay="0.3s">
+                    		<h4>WHAT WE OFFER</h4>
+	                        <nav>
+                        		<a href="clearance.php">Clearance & Forwarding</a>
+	                            <a href="road-trucking.php">Road Transportation</a>
+	                            <a href="air-freight.php">Air Freight</a>
+	                            <a href="goods.php">Import & Exports of Goods</a>
+	                            <a href="warehousing.php">Warehousing</a>
+	                            <a href="supply-chain-management.php">Supply Chain</a>
+	                        </nav>
+	                    </div>
+	                    <div class="col-sm-2 wow zoomIn" data-wow-delay="0.3s">
+                    		<h4>MAIN LINKS</h4>
+	                        <nav>
+                        		<a href="index.php">Home</a>
+	                            <a href="services.php">Our Services</a>
+	                            <a href="about-us.php">About Us</a>
+
+	                            <a href="contact.php">Contact</a>
+	                        </nav>
+	                    </div>
+	                    <div class="col-sm-4 wow zoomIn" data-wow-delay="0.3s">
+                    		<h4>CONTACT INFO</h4>
+	                        Everyday is a new day for us and we work really hard to satisfy our customers everywhere.
+	                        <div class="contact-info">
+	                            <span><i class="fa fa-location-arrow"></i><strong>DK INTERNATIONAL TRADING LIMITED
+                            </strong><br>ADD: NO.2711,NO.488, SOUTH HAIZHU,GUANGZHOU AVE,Guangzhou, 510220,CN</span>
+	                            <span><i class="fa fa-phone"></i>+86 13450260513/ +86 17817186458/(020) 8450 0094 </span>
+	                            <span><i class="fa fa-envelope"></i>dkintrtrading@outlook.com </span>
+	                            <span><i class="fa fa-clock-o"></i>Mon - Sat  8.00 - 17.00</span>
+	                        </div>
+	                    </div>
+	                </div>
+             		<div class="copy text-right"><a id="to-top" href="#this-is-top"><i class="fa fa-chevron-up"></i></a>Created by <a href="#">Astute Tech</a> &copy; 2017 Zeel Logistics All rights reserved.</div>
+	             </div>
+	        </footer>

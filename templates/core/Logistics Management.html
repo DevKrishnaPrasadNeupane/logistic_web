@@ -1,0 +1,77 @@
+{% extends 'partials/base.html' %}
+{% load static %}
+{% block content %}
+
+<body data-scrolling-animations="true">
+    <div class="sp-body">
+        <div class="bg-image page-title">
+            <div class="container-fluid">
+                <a href="#"><h1>Logistics Management</h1></a>
+                <div class="pull-right">
+                    <a href="{% url 'home' %}"><i class="fa fa-home fa-lg"></i></a> &nbsp;&nbsp;|&nbsp;&nbsp;
+                    <a href="">Our services</a>&nbsp;&nbsp;|&nbsp;&nbsp;
+                    <a href="{% url 'Logistics_Management' %}">Logistics Management</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="container-fluid block-content">
+            <div class="row">
+                   {% include 'partials/side_bar.html' %}
+                <div class="col-sm-9 main-content">
+                    <h1 class="text-center italic wow zoomIn" data-wow-delay="0.3s">
+                        At DK INTERNATIONAL TRADING LIMITED, we deliver complete logistics solutions, covering transportation, warehousing, and distribution with efficiency and reliability.
+                    </h1>
+                    <img src="{% static 'media/images/6.jpg' %}" class="full-width wow zoomIn" data-wow-delay="0.3s" alt="Img">
+                    <div class="row">
+                        <div class="col-xs-6 wow zoomIn" data-wow-delay="0.3s">
+                            <p>At DK INTERNATIONAL TRADING LIMITED, we provide end-to-end logistics solutions tailored to meet diverse client needs. Our logistics management services cover transportation, warehousing, and distribution with efficiency and reliability at the core.</p>
+                            <p>We handle every step of the process to ensure smooth movement of goods, whether it’s by sea, air, or land. From customs documentation to final delivery, our team ensures that shipments are secure, timely, and cost-effective.</p>
+
+                            <img src="{% static 'media/images/4.jpg' %}" class="full-width" alt="Img">
+                            <h4>Logistics Management</h4>
+                            <p>Strategic Sourcing Procurement Modern day procurement undertaken with improved compliance can result in greater savings.</p>
+                            <p>We handle every step of the process to ensure smooth movement of goods, whether it’s by sea, air, or land. From customs documentation to final delivery, our team ensures that shipments are secure, timely, and cost-effective.</p>
+                        </div>
+
+                        <div class="col-xs-6 wow zoomIn" data-wow-delay="0.3s">
+                            <h4>What we offer</h4>
+                            <p>Zeel Logistics provides a reasonable yet comprehensive transportation network within East Africa and will be in a position to handle the following:</p>
+                            <ul class="fa-ul">
+                                <li><i class="fa fa-li fa-long-arrow-right"></i> Coordinating transportation, warehousing, and distribution</li>
+                                <li><i class="fa fa-li fa-long-arrow-right"></i> Handling all shipment types: FOB (Free on Board), CIF (Cost, Insurance & Freight), DDP (Delivered Duty Paid)</li>
+                                <li><i class="fa fa-li fa-long-arrow-right"></i> Reliable and efficient supply chain support</li>
+                                <li><i class="fa fa-li fa-long-arrow-right"></i> Optimized solutions to reduce costs and transit times</li>
+                            </ul>
+
+                            <img src="{% static 'media/images/5.jpg' %}" class="full-width" alt="Img">
+                            <h4>TIMELY DELIVERY</h4>
+                            <p>Our operations are guided by timelines as a value and we endeavor to work together with the client on delivery.</p>
+                        </div>
+                    </div>
+
+                    <p class="text-center">
+                        <a href="{% url 'contact' %}" class="btn btn-danger btn-default wow zoomIn" data-wow-delay="0.3s">Contact Us</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JS Scripts -->
+    <script src="{% static 'js/jquery-1.11.3.min.js' %}"></script>
+    <script src="{% static 'js/jquery-ui.min.js' %}"></script>
+    <script src="{% static 'js/bootstrap.min.js' %}"></script>
+    <script src="{% static 'js/modernizr.custom.js' %}"></script>
+    <script src="{% static 'assets/switcher/js/switcher.js' %}"></script>
+    <script src="{% static 'assets/owl-carousel/owl.carousel.min.js' %}"></script>
+    <script src="{% static 'assets/isotope/jquery.isotope.min.js' %}"></script>
+    <script src="{% static 'js/jquery.smooth-scroll.js' %}"></script>
+    <script src="{% static 'js/wow.min.js' %}"></script>
+    <script src="{% static 'js/jquery.placeholder.min.js' %}"></script>
+    <script src="{% static 'js/smoothscroll.min.js' %}"></script>
+    <script src="{% static 'js/theme.js' %}"></script>
+</body>
+</html>
+
+{% endblock content %}

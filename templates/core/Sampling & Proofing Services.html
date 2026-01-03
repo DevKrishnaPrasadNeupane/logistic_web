@@ -1,0 +1,84 @@
+{% extends 'partials/base.html' %}
+{% load static %}
+{% block content %}
+
+<body data-scrolling-animations="true">
+    <div class="sp-body">
+
+        <div class="bg-image page-title">
+            <div class="container-fluid">
+                <a href="#"><h1>Sampling & Proofing Services</h1></a>
+                <div class="pull-right">
+                    <a href="{% url 'home' %}"><i class="fa fa-home fa-lg"></i></a> &nbsp;&nbsp;|&nbsp;&nbsp;
+                    <a href="">Our services</a>&nbsp;&nbsp;|&nbsp;&nbsp;
+                    <a href="{% url 'Sampling_&_Proofing_Services' %}">Sampling & Proofing Services</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="container-fluid block-content">
+            <div class="row">
+
+                {% include 'partials/side_bar.html' %}
+
+                <div class="col-sm-9 main-content">
+                    <h1 class="text-center italic wow zoomIn" data-wow-delay="0.3s">
+                       Contact our customer service and we will find the best quality samples that will meet all your requirements.
+                    </h1>
+
+                    <img src="{% static 'media/images/10.png' %}" class="full-width wow zoomIn" data-wow-delay="0.3s" alt="Img">
+
+                    <div class="row">
+                        <div class="col-xs-6 wow zoomIn" data-wow-delay="0.3s">
+                            <p>At DK INTERNATIONAL TRADING LIMITED, we understand that quality begins at the sampling stage. Our sampling and proofing services ensure that every detail — from materials to design — meets your requirements before mass production. By verifying quality, design accuracy, and feasibility upfront, we help reduce risks and guarantee satisfaction.</p>
+
+                            <img src="{% static 'media/images/4.jpg' %}" class="full-width" alt="Img">
+
+                            <h4>Sampling & Proofing Services</h4>
+                            <p>ontact our customer service and we will find the best quality samples that will meet all your requirements. We provide comprehensive sampling and proofing solutions to ensure product quality, design accuracy, and manufacturing feasibility before mass production begins. .</p>
+                            <pAt DK INTERNATIONAL TRADING LIMITED, we understand that quality begins at the sampling stage. Our sampling and proofing services ensure that every detail — from materials to design — meets your requirements before mass production. By verifying quality, design accuracy, and feasibility upfront, we help reduce risks and guarantee satisfaction.</p>
+                        </div>
+
+                        <div class="col-xs-6 wow zoomIn" data-wow-delay="0.3s">
+                            <h4>What we offer</h4>
+                            <p>Our customer service team works closely with clients to identify the best sampling solutions for their unique needs. With our comprehensive proofing process, we provide peace of mind that the final product will meet the highest standards.</p>
+
+                            <ul class="fa-ul">
+                                <li><i class="fa fa-li fa-long-arrow-right"></i>High-quality product samples</li>
+                                <li><i class="fa fa-li fa-long-arrow-right"></i>Proofing for design accuracy</li>
+                                <li><i class="fa fa-li fa-long-arrow-right"></i>Feasibility checks before production</li>
+                                <li><i class="fa fa-li fa-long-arrow-right"></i>Fast and reliable sample delivery</li>
+
+                            </ul>
+
+                            <img src="{% static 'media/images/5.jpg' %}" class="full-width" alt="Img">
+                            <h4>TIMELY DELIVERY</h4>
+                            <p>We ensure sample requests are fulfilled quickly and accurately, keeping your production timelines on track..</p>
+                        </div>
+                    </div>
+
+                    <p class="text-center">
+                        <a href="{% url 'contact' %}" class="btn btn-danger btn-default wow zoomIn" data-wow-delay="0.3s">Contact Us</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- JS Scripts -->
+    <script src="{% static 'js/jquery-1.11.3.min.js' %}"></script>
+    <script src="{% static 'js/jquery-ui.min.js' %}"></script>
+    <script src="{% static 'js/bootstrap.min.js' %}"></script>
+    <script src="{% static 'js/modernizr.custom.js' %}"></script>
+    <script src="{% static 'assets/switcher/js/switcher.js' %}"></script>
+    <script src="{% static 'assets/owl-carousel/owl.carousel.min.js' %}"></script>
+    <script src="{% static 'assets/isotope/jquery.isotope.min.js' %}"></script>
+    <script src="{% static 'js/jquery.smooth-scroll.js' %}"></script>
+    <script src="{% static 'js/wow.min.js' %}"></script>
+    <script src="{% static 'js/jquery.placeholder.min.js' %}"></script>
+    <script src="{% static 'js/smoothscroll.min.js' %}"></script>
+    <script src="{% static 'js/theme.js' %}"></script>
+</body>
+
+{% endblock content %}

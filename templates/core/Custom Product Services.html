@@ -1,0 +1,83 @@
+{% extends 'partials/base.html' %}
+{% load static %}
+{% block content %}
+
+<body data-scrolling-animations="true">
+    <div class="sp-body">
+
+
+        <div class="bg-image page-title">
+            <div class="container-fluid">
+                <a href="#"><h1>Custom Product Services</h1></a>
+                <div class="pull-right">
+                    <a href="{% url 'home' %}"><i class="fa fa-home fa-lg"></i></a> &nbsp;&nbsp;|&nbsp;&nbsp;
+                    <a href="">Our services</a>&nbsp;&nbsp;|&nbsp;&nbsp;
+                    <a href="{% url 'Custom_Product_Services'%}">Custom Product Services</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="container-fluid block-content">
+            <div class="row">
+
+                {% include 'partials/side_bar.html' %}
+
+                <div class="col-sm-9 main-content">
+                    <h1 class="text-center italic wow zoomIn" data-wow-delay="0.3s">
+                       We provide tailor-made solutions to meet your unique requirements, ensuring the right product from concept to final delivery.
+                    </h1>
+
+                    <img src="{% static 'media/images/7.jpg' %}" class="full-width wow zoomIn" data-wow-delay="0.3s" alt="Img">
+
+                    <div class="row">
+                        <div class="col-xs-6 wow zoomIn" data-wow-delay="0.3s">
+                            <p>Strategic sourcing is about more than just finding suppliers — it’s about building long-term partnerships that ensure quality, reliability, and value. At DK INTERNATIONAL TRADING LIMITED, we manage the full procurement cycle, from identifying trusted suppliers to negotiating the best terms, so that our clients always receive superior products at competitive prices.</p>
+
+                            <img src="{% static 'media/images/4.jpg' %}" class="full-width" alt="Img">
+
+                            <p> Our expert team ensures that sourcing is done with professionalism and compliance, reducing risks and optimizing costs. With our strategic procurement services, businesses can focus on growth while we take care of securing the right products and services.></p>
+                        </div>
+
+                        <div class="col-xs-6 wow zoomIn" data-wow-delay="0.3s">
+                            <h4>What we offer</h4>
+                            <p>Our expert team ensures that sourcing is done with professionalism and compliance, reducing risks and optimizing costs. With our strategic procurement services, businesses can focus on growth while we take care of securing the right products and services.</p>
+
+                            <ul class="fa-ul">
+                                <li><i class="fa fa-li fa-long-arrow-right"></i> Comprehensive supplier evaluation</li>
+                                <li><i class="fa fa-li fa-long-arrow-right"></i> Competitive pricing and cost savings</li>
+                                <li><i class="fa fa-li fa-long-arrow-right"></i> Transparent procurement process</li>
+                                <li><i class="fa fa-li fa-long-arrow-right"></i> n-time and reliable delivery assurance</li>
+                            </ul>
+
+                            <img src="{% static 'media/images/5.jpg' %}" class="full-width" alt="Img">
+                            <h4>TIMELY DELIVERY</h4>
+                            <p>We prioritize efficiency and timelines, making sure that every procurement order is fulfilled on schedule to meet client expectations.</p>
+                        </div>
+                    </div>
+
+                    <p class="text-center">
+                        <a href="{% url 'contact' %}" class="btn btn-danger btn-default wow zoomIn" data-wow-delay="0.3s">Contact Us</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- JS Scripts -->
+    <script src="{% static 'js/jquery-1.11.3.min.js' %}"></script>
+    <script src="{% static 'js/jquery-ui.min.js' %}"></script>
+    <script src="{% static 'js/bootstrap.min.js' %}"></script>
+    <script src="{% static 'js/modernizr.custom.js' %}"></script>
+    <script src="{% static 'assets/switcher/js/switcher.js' %}"></script>
+    <script src="{% static 'assets/owl-carousel/owl.carousel.min.js' %}"></script>
+    <script src="{% static 'assets/isotope/jquery.isotope.min.js' %}"></script>
+    <script src="{% static 'js/jquery.smooth-scroll.js' %}"></script>
+    <script src="{% static 'js/wow.min.js' %}"></script>
+    <script src="{% static 'js/jquery.placeholder.min.js' %}"></script>
+    <script src="{% static 'js/smoothscroll.min.js' %}"></script>
+    <script src="{% static 'js/theme.js' %}"></script>
+</body>
+</html>
+
+{% endblock content %}
